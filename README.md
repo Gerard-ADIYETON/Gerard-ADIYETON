@@ -7,19 +7,32 @@ Je suis un Data Analyst en formation, passionné par l'analyse des données et l
 Je développe progressivement mes compétences en analyse, nettoyage, exploration et visualisation des données à travers des projets pratiques orientés métier.
 
 📍 Basé au Bénin
+
 🎯 Objectif : contribuer à des projets d'analyse de données pour des entreprises et organisations internationales.
 
 ---
 
 🛠️ Compétences techniques
 
-Outil| Niveau / Utilisation
-Python| Intermédiaire
-Pandas| Nettoyage et analyse des données
-SQL| Intermédiaire
-MySQL| Requêtes et analyse de données
-Power BI| Création de tableaux de bord
-Excel| Révision et perfectionnement
+- Langages et analyse de données
+
+Python : niveau intermédiaire 
+
+Pandas : nettoyage et manipulation des données
+
+SQL : niveau intermédiaire
+
+MySQL : requêtes et analyse de données
+
+- Visualisation des données
+
+Power BI : création de tableaux de bord interactifs
+
+- Outils complémentaires
+
+Excel : révision et perfectionnement
+
+---
 
 📊 Projet réalisé
 
