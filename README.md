@@ -1,6 +1,6 @@
 Bonjour, je suis Gérard ADIYETON 👋
 
-Data Analyst | Python | SQL | Power BI
+Data Analyst | Excel | Python | SQL | Power BI
 
 Je suis un Data Analyst en formation, passionné par l'analyse des données et la transformation des données brutes en informations utiles à la prise de décision.
 
@@ -15,8 +15,8 @@ Je développe progressivement mes compétences en analyse, nettoyage, exploratio
 🛠️ Compétences techniques
 
 - Langages et analyse de données
-
-Python : niveau intermédiaire 
+  
+Python : niveau intermédiaire
 
 Pandas : nettoyage et manipulation des données
 
